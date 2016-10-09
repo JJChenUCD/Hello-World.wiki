@@ -1,4 +1,5 @@
 PREPARATION:
+
 . What is relational database, and non-relationship database?   
 
 . What does SQL do? 
